@@ -32,13 +32,13 @@ gem 'rsolr'
 gem 'rubyzip', '~>3'
 gem 'sidekiq-pro', '~> 8', source: 'https://gems.contribsys.com'
 gem 'traject'
-gem 'tzinfo-data', platforms: %i[mingw mswin x64_mingw jruby]
+gem 'tzinfo-data', platforms: %i[windows jruby]
 gem 'upennlib-rubocop', require: false
 
 group :development, :test do
   gem 'byebug'
   gem 'capybara'
-  gem 'debug', platforms: %i[mri mingw x64_mingw]
+  gem 'debug', platforms: %i[mri windows]
   gem 'factory_bot_rails', '~> 6.0'
   gem 'rspec-rails', '~> 6.0.0'
   gem 'rubocop-factory_bot'
