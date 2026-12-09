@@ -138,7 +138,7 @@
       <str name="q.op">AND</str>
 
       <!-- "query slop" see guide for how slop functions https://solr.apache.org/guide/solr/latest/query-guide/edismax-query-parser.html#using-slop -->
-      <int name="qs">1</int>
+      <int name="qs">0</int>
 
       <!-- "phrase slop" distance between tokens for a match in phrase query -->
       <int name="ps">1</int>
