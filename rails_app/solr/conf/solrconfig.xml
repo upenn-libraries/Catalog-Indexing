@@ -58,9 +58,10 @@
     <processor class="solr.RunUpdateProcessorFactory"/>
   </updateRequestProcessorChain>
 
-  <!-- solr lib dirs -->
-  <lib dir="${solr.install.dir:../../../..}/modules/analysis-extras/lib" />
-<!--  <lib dir="${solr.install.dir:../../../..}/contrib/analysis-extras/lib" />-->
+  <!-- The ICU analysis classes used in schema.xml come from the analysis-extras module.
+       Enable it on the Solr nodes with SOLR_MODULES=analysis-extras rather than a <lib>
+       directive: Solr refuses <lib> in configsets uploaded without authentication, disables
+       it by default from 9.8 and removes it in 10. -->
 
   <dataDir>${solr.data.dir:}</dataDir>
 
