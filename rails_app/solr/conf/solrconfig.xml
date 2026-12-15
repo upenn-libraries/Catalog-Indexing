@@ -58,10 +58,6 @@
     <processor class="solr.RunUpdateProcessorFactory"/>
   </updateRequestProcessorChain>
 
-  <!-- solr lib dirs -->
-  <lib dir="${solr.install.dir:../../../..}/modules/analysis-extras/lib" />
-<!--  <lib dir="${solr.install.dir:../../../..}/contrib/analysis-extras/lib" />-->
-
   <dataDir>${solr.data.dir:}</dataDir>
 
   <query>
