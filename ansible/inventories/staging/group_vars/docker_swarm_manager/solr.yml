@@ -9,6 +9,7 @@ solr_custom_env_variables:
   SOLR_ENABLE_AUTHENTICATION: "yes"
   SOLR_HEAP: "24G"
   SOLR_JAVA_MEM: "-Xms76G -Xmx76G"
+  SOLR_MODULES: "analysis-extras"
   SOLR_OPTS: "-Dsolr.max.booleanClauses=2048"
 
 solr_docker_image_name: bitnamilegacy/solr
